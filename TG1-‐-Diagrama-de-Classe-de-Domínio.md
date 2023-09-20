@@ -1,0 +1,2 @@
+Aqui está disponibilizado o link para o arquivo do [Diagrama de Caso de Uso](https://drive.google.com/file/d/1jPXyNvUoiUkPiozw5tTyYFGbfZOgx0DA/view?usp=sharing).
+Acesse e faça o download para ter o arquivo .mdj a sua disposição!
