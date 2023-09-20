@@ -1,2 +1,2 @@
-Abaixo deixo disponibilizado o link para o arquivo UML do diagrama de Classe de Domínio:
+Abaixo está disponibilizado o link para o arquivo UML do diagrama de Classe de Domínio:
 [Diagrama de Classe de Domínio](https://drive.google.com/file/d/1KM4umiL5S45nbQzsT27MdmKRN5GG3BxC/view?usp=drive_link)
