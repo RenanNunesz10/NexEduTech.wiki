@@ -1,1 +1,1 @@
-Aqui está disponibilizado o link para o arquivo do [Diagrama de Sequência Inicial](https://drive.google.com/file/d/19DLQxoHmxqakLanuQzCDKL9vU56YQOIB/view?usp=drive_link). Acesse e faça o download para ter o arquivo .mdj a sua disposição!
+Aqui está disponibilizado o link para o arquivo do [Diagrama de Sequência Inicial](https://drive.google.com/file/d/1vB-ZbQVUgiO3xi-uXYZDfTtZzWKQiYIF/view?usp=sharing). Acesse e faça o download para ter o arquivo .mdj a sua disposição!
