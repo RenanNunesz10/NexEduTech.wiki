@@ -1,0 +1,1 @@
+Aqui está disponibilizado o link para o arquivo do [Diagrama de Sequência Detalhado](https://drive.google.com/file/d/1CsttL7u2FnbtSmGrsWk2qiePIFtzgU8I/view?usp=sharing). Acesse e faça o download para ter o arquivo .mdj a sua disposição!
