@@ -1,0 +1,1 @@
+Aqui está disponibilizado o link para o arquivo do [Diagrama de Classe de Projeto](https://drive.google.com/file/d/1khAFTDelFyO6-a_1H-GpnJNP0s8cwUJK/view?usp=sharing). Acesse e faça o download para ter o arquivo .mdj a sua disposição!
